@@ -1,11 +1,14 @@
 # People's Pharmacy — Oxford Street, London
 
-**Author:** Chhatra Baral (`chhatra.baral@gmail.com`)  
-**Course:** Level 5 Diploma in Web Application Development (Milestone Project 1 — User-Centric Frontend Development)
+**Author / Student:** Chhatra Baral  
+**Contact Email:** [chhatra.baral@gmail.com](mailto:chhatra.baral@gmail.com)  
+**Qualification:** Gateway Qualifications Level 5 Diploma in Web Application Development  
+**Unit:** Unit 1 — User Centric Front End Development (H/617/9937)  
+**Live Deployment:** [https://chhatrab.github.io/peoples-pharmacy/](https://chhatrab.github.io/peoples-pharmacy/)  
+**GitHub Repository:** [https://github.com/ChhatraB/peoples-pharmacy](https://github.com/ChhatraB/peoples-pharmacy)  
 
 A responsive, accessible, user-centric community pharmacy web portal built with **HTML5**, **CSS3**, and **Bootstrap 5**. The project demonstrates how an independent London community pharmacy can communicate NHS clinical services—including **NHS Pharmacy First**, **Electronic Prescription Service (EPS)** nominations, and **Hypertension Case-Finding**—to diverse local patients and commuters.
 
----
 
 ## 1. User Experience (UX) Design
 
