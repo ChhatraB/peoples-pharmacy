@@ -73,7 +73,7 @@ A responsive, accessible, user-centric community pharmacy web portal built with 
 * **Clinical Pathway Reference:** Service descriptions and age thresholds reflect NHS England Community Pharmacy Contractual Framework (CPCF) & Pharmacy First clinical pathways.
 * **Disclaimer:** This website is an educational frontend development project created by Chhatra Baral for the Level 5 Diploma in Web Application Development and represents a fictional community pharmacy branch.
   
-* ## 6. Reflection & Evaluation
+## 6. Reflection & Evaluation
 
 This project enabled me to apply semantic HTML5, CSS3, and Bootstrap 5 to design and build a responsive, multi-page community pharmacy web application for a real-world healthcare context. Through the project, I strengthened my understanding of user-centred information hierarchy, accessible layout design, responsive styling, and client-side form validation.
 
